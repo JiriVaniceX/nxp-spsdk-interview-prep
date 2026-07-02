@@ -1,0 +1,9 @@
+[project]
+name = "nxp-spsdk-interview-prep"
+version = "0.1.0"
+description = "Preparation repository for NXP SPSDK developer interview"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
